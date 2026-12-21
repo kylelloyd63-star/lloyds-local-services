@@ -24,7 +24,8 @@ checks the confirmation screen only. It cannot confirm email delivery.
 
 | Files | Purpose |
 |---|---|
-| [index.html](index.html) | Service descriptions, contact form, inline styling and navigation for Home, Services, About and Contact |
+| [index.html](index.html) | Service descriptions, contact form, prices, local work and the quote form |
+| [shore](shore/) | Site artwork, font files and licenses, styles and optional interactions |
 | [privacy.html](privacy.html) | Public notice covering the quote form and third-party processing |
 | [sourceink-privacy.html](sourceink-privacy.html) and [sourcetome-privacy.html](sourcetome-privacy.html) | Preserve old links to the current Dripstatic Studios app privacy notices |
 | [CNAME](CNAME), [robots.txt](robots.txt) and [sitemap.xml](sitemap.xml) | Custom domain and search engine settings |
