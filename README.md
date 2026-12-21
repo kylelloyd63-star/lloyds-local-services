@@ -24,7 +24,8 @@ checks the confirmation screen only. It cannot confirm email delivery.
 
 | Files | Purpose |
 |---|---|
-| [index.html](index.html) | Service descriptions, contact form, prices, local work and the quote form |
+| [index.html](index.html) | The island, finished products and project briefs |
+| [templates](templates/) | Six interactive examples marked DSS. All reservations, prices and tickets inside the demos are illustrative. |
 | [shore](shore/) | Site artwork, font files and licenses, styles and optional interactions |
 | [privacy.html](privacy.html) | Public notice covering the quote form and third-party processing |
 | [sourceink-privacy.html](sourceink-privacy.html) and [sourcetome-privacy.html](sourcetome-privacy.html) | Preserve old links to the current Dripstatic Studios app privacy notices |

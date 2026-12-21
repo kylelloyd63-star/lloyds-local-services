@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>After Hours | Interactive DSS template</title>
+<meta name="description" content="Explore the After Hours example design from Dripstatic Studios. Move the light, switch acts and put together a ticket.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#160d2a">
+<link rel="canonical" href="https://lloydslocalservices.com/templates/night/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lloyd’s Local Services">
+<meta property="og:title" content="After Hours | Interactive DSS template">
+<meta property="og:description" content="Move the light, switch acts and put together a ticket.">
+<meta property="og:url" content="https://lloydslocalservices.com/templates/night/">
+<meta property="og:image" content="https://lloydslocalservices.com/shore/gallery-social-697a3ec33416.jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lloyd’s Local Services. Try the interactive website templates.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="After Hours | Interactive DSS template">
+<meta name="twitter:description" content="Move the light, switch acts and put together a ticket.">
+<meta name="twitter:image" content="https://lloydslocalservices.com/shore/gallery-social-697a3ec33416.jpeg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/shore/dm-sans-9fea608a947e.woff2" crossorigin>
+<link rel="stylesheet" href="/shore/core-b49a07ee611a.css">
+<link rel="stylesheet" href="/shore/samples-0622007a7d51.css">
+<script defer src="/shore/optics-4df9ebd3fc59.js"></script>
+<script defer src="/shore/samples-8767127e6f05.js"></script>
+</head>
+<body class="sample night" data-template="night" style="--tone:#160d2a;--spot:#ceff57">
+<a class="skip" href="#example">Skip to interactive example</a>
+<header class="dss-line">
+ <a class="up-link" href="/templates/" aria-label="Back to DSS gallery"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7 7-7-7 7-7"/></svg> <span>Gallery</span></a>
+ <div class="switch">
+  <a href="/templates/fern/" aria-label="Previous template, In Bloom" title="In Bloom"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7 7-7-7 7-7"/></svg></a>
+  <span><b>06</b> / 06</span>
+  <a href="/templates/finch/" aria-label="Next template, Finch &amp; Kettle" title="Finch &amp; Kettle"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+ </div>
+ <a class="adopt" href="/?design=night#contact">Use this design <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</header>
+<main id="example">
+ <div class="water-line"><span class="seal" aria-label="Dripstatic Studios sample"><img alt="" src="/shore/studio-drop-d4a4a1b78e2e.svg" width="13" height="17"> DSS</span> <span>Preview</span></div>
+ <div class="sample-head">
+ <div class="stage-name"><svg viewBox="0 0 40 36" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="M1 31h37M2 24 13 4l8 14 6-9 9 15" fill="none"/></svg>AFTER HOURS</div>
+ <a href="#passes">See the lineup ↘</a>
+</div>
+<section class="night-stage">
+ <div class="night-copy">
+  <p class="tag">Summer session &nbsp; / &nbsp; Vol. 08</p>
+  <h1>Late<br><i>Bloom.</i></h1>
+  <p class="big">Three live sets beneath the rafters of the old mill. Doors at seven.</p>
+  <a class="action" href="#passes">Build a pass <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M8 19h11V8"/></svg></a>
+ </div>
+ <div class="light-desk">
+  <div class="night-art">
+   <div class="flood"></div>
+   <img id="act-poster" width="900" height="660" src="/shore/ll-luna-de324886d1f2.webp" alt="An illustrated moth with patterned gold, blue and orange wings">
+   <div class="bulb"></div>
+   <span class="watermark">DSS</span>
+  </div>
+  <div class="lineitem"><label for="lighting">Move the spotlight</label><output for="lighting" id="lit-value">Center</output></div>
+  <input type="range" id="lighting" min="0" max="100" value="50">
+ </div>
+</section>
+<section id="passes">
+ <div>
+  <p class="tag">Lineup &nbsp; / &nbsp; July 18</p>
+  <h2>Pick your <i>show.</i></h2>
+  <div class="acts choices" data-choice="act" aria-label="Artist">
+   <button value="0" aria-pressed="true"><img src="/shore/ll-luna-de324886d1f2.webp" width="900" height="660" alt=""><b>Moth Radio</b><span>7 PM</span></button>
+   <button value="1" aria-pressed="false"><img src="/shore/ll-flare-c38d6174ea3b.webp" width="900" height="660" alt=""><b>Sun Cutter</b><span>8 PM</span></button>
+   <button value="2" aria-pressed="false"><img src="/shore/ll-drift-aa9c5bfefc95.webp" width="900" height="660" alt=""><b>Spiral Club</b><span>9 PM</span></button>
+  </div>
+ </div>
+ <div class="pass">
+  <div class="lineitem"><span class="tag">Sample pass</span><span>18 / 07</span></div>
+  <h3 id="headliner">Moth Radio</h3>
+  <p id="genre">Warm synths &amp; slow beats</p>
+  <div class="choices" data-choice="ticket" aria-label="Admission"><button aria-pressed="true" value="0">One set · $16</button><button aria-pressed="false" value="1">All sets · $35</button></div>
+  <div class="lineitem"><span>Passes</span><div class="countbox"><button type="button" data-add="-1" aria-label="Fewer passes">−</button><output id="count" aria-label="passes">1</output><button type="button" data-add="1" aria-label="More passes">+</button></div></div>
+  <div class="result"><output id="sum" aria-label="Sample price">$16</output><button class="action" id="finish">Preview ticket</button></div>
+  <p class="tuck" id="receipt" role="status">Old mill · 7 PM · General admission</p>
+  <div class="barcode" aria-hidden="true"></div>
+ </div>
+</section>
+</main>
+<aside class="endcap">
+ <div><p class="kicker">DSS <span>✦</span> Arts &amp; events <span>✦</span> After Hours</p>
+ <h2>Make it <i>yours.</i></h2>
+ <p>Prices and interactions here illustrate a fictional business. No orders, bookings or payments go through. The DSS mark identifies the preview.</p></div>
+ <nav aria-label="Choose an example"><a class="btn primary glint" href="/?design=night#contact">Use this design <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+ <a class="btn outline" href="/templates/finch/">Next · Finch &amp; Kettle <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="text-link" href="/templates/">Back to all designs</a></nav>
+</aside>
+<noscript>JavaScript is off. Turn it on to try the controls. You can still choose this design above.</noscript>
+</body>
+</html>
