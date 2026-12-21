@@ -20,7 +20,7 @@ jobs:
       - name: Run Ops Drift Gate
         id: ops_gate
         continue-on-error: true
-        uses: kylelloyd63-star/ops-drift-gate@2bef6898682cf53a8d716dd982114393ed346922 # v0.1.1
+        uses: kylelloyd63-star/ops-drift-gate@5ed298130ee77203a6269be036af6fc6b387cc53 # v0.1.5
         with:
           path: .
           fail_on_undocumented: "false"
