@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Last Ferry | Interactive DSS template</title>
+<meta name="description" content="Explore the The Last Ferry example design from Dripstatic Studios. Look around the inn, choose a room and price the stay.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#091a29">
+<link rel="canonical" href="https://lloydslocalservices.com/templates/cove/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lloyd’s Local Services">
+<meta property="og:title" content="The Last Ferry | Interactive DSS template">
+<meta property="og:description" content="Look around the inn, choose a room and price the stay.">
+<meta property="og:url" content="https://lloydslocalservices.com/templates/cove/">
+<meta property="og:image" content="https://lloydslocalservices.com/shore/gallery-social-697a3ec33416.jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lloyd’s Local Services. Try the interactive website templates.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Last Ferry | Interactive DSS template">
+<meta name="twitter:description" content="Look around the inn, choose a room and price the stay.">
+<meta name="twitter:image" content="https://lloydslocalservices.com/shore/gallery-social-697a3ec33416.jpeg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/shore/dm-sans-9fea608a947e.woff2" crossorigin>
+<link rel="stylesheet" href="/shore/core-b49a07ee611a.css">
+<link rel="stylesheet" href="/shore/samples-0622007a7d51.css">
+<script defer src="/shore/optics-4df9ebd3fc59.js"></script>
+<script defer src="/shore/samples-8767127e6f05.js"></script>
+</head>
+<body class="sample cove" data-template="cove" style="--tone:#091a29;--spot:#f4c890">
+<a class="skip" href="#example">Skip to interactive example</a>
+<header class="dss-line">
+ <a class="up-link" href="/templates/" aria-label="Back to DSS gallery"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7 7-7-7 7-7"/></svg> <span>Gallery</span></a>
+ <div class="switch">
+  <a href="/templates/prints/" aria-label="Previous template, Lightkeeper Press" title="Lightkeeper Press"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7 7-7-7 7-7"/></svg></a>
+  <span><b>04</b> / 06</span>
+  <a href="/templates/fern/" aria-label="Next template, In Bloom" title="In Bloom"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+ </div>
+ <a class="adopt" href="/?design=cove#contact">Use this design <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</header>
+<main id="example">
+ <div class="water-line"><span class="seal" aria-label="Dripstatic Studios sample"><img alt="" src="/shore/studio-drop-d4a4a1b78e2e.svg" width="13" height="17"> DSS</span> <span>Preview</span></div>
+ <section class="inn">
+ <img id="panorama" width="1580" height="762" src="/shore/ll-inn-dock-2a66157bbf93.webp" alt="Harbor entrance and island inn under the Milky Way">
+ <div class="sample-head"><div class="stage-name">✵ &nbsp;The Last Ferry</div><a href="#stay">Plan a stay ↘</a></div>
+ <div class="evening">
+  <p class="tag">North Atlantic &nbsp; · &nbsp; Island inn</p>
+  <h1>Stay past<br><i>sunset.</i></h1>
+  <p class="big">Three rooms. A working dock. The whole night to watch the sky.</p>
+  <a href="#stay" class="action">Plan a stay <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M8 19h11V8"/></svg></a>
+ </div>
+ <div class="pan-buttons choices" data-choice="view" aria-label="Tour the inn">
+  <button aria-pressed="true" value="0">The dock</button><button aria-pressed="false" value="1">Lantern room</button><button aria-pressed="false" value="2">Workshop</button>
+ </div>
+ <span class="watermark">DSS</span>
+</section>
+<section id="stay">
+ <div>
+  <p class="tag">Overnight &nbsp; / &nbsp; Sample itinerary</p>
+  <h2>A room for <i>two.</i></h2>
+  <p class="big">Wake up to the boats leaving the harbor. Breakfast and a round-trip launch are included.</p>
+  <div class="choices bunks" data-choice="room" aria-label="Room">
+   <button value="0" aria-pressed="true">The Boathouse <span>$165</span></button>
+   <button value="1" aria-pressed="false">East Window <span>$195</span></button>
+   <button value="2" aria-pressed="false">Keeper’s Loft <span>$240</span></button>
+  </div>
+ </div>
+ <div class="itinerary">
+  <p class="tag">Aboard the Stella</p>
+  <p id="room-note">A queen bed and front-row view of the morning catch.</p>
+  <div class="lineitem"><span>Nights</span><div class="countbox"><button type="button" data-add="-1" aria-label="Fewer nights">−</button><output id="count" aria-label="nights">2</output><button type="button" data-add="1" aria-label="More nights">+</button></div></div>
+  <p class="label">Launch from the mainland</p>
+  <div class="choices" data-choice="boat" aria-label="Launch time">
+   <button value="0" aria-pressed="true">2 PM</button><button value="1" aria-pressed="false">4 PM</button><button value="2" aria-pressed="false">6 PM</button>
+  </div>
+  <div class="result"><output id="sum" aria-label="Sample total">$330</output><button class="action" id="finish">See itinerary</button></div>
+  <p class="tuck" id="receipt" role="status">Two nights for two guests, before tax.</p>
+ </div>
+</section>
+</main>
+<aside class="endcap">
+ <div><p class="kicker">DSS <span>✦</span> Travel &amp; stays <span>✦</span> The Last Ferry</p>
+ <h2>Make it <i>yours.</i></h2>
+ <p>Prices and interactions here illustrate a fictional business. No orders, bookings or payments go through. The DSS mark identifies the preview.</p></div>
+ <nav aria-label="Choose an example"><a class="btn primary glint" href="/?design=cove#contact">Use this design <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+ <a class="btn outline" href="/templates/fern/">Next · In Bloom <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="text-link" href="/templates/">Back to all designs</a></nav>
+</aside>
+<noscript>JavaScript is off. Turn it on to try the controls. You can still choose this design above.</noscript>
+</body>
+</html>
