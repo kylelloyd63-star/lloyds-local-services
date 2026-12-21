@@ -1,0 +1,40 @@
+# Public service inventory. No logins, inboxes, account identifiers or recovery details.
+# A detected integration does not establish who controls it. Unknown facts stay open.
+version: 1
+services:
+  lloyds-domain:
+    provider: custom-domain
+    purpose: Route lloydslocalservices.com and its www alias to the public site
+    required_for_production: true
+    custody:
+      owner: null
+      billing_owner: null
+      transferable: unknown
+      recovery_procedure: null
+  lloyds-brief:
+    provider: formsubmit
+    purpose: Deliver submitted project briefs and optional reference images
+    required_for_production: true
+    custody:
+      owner: null
+      billing_owner: null
+      transferable: unknown
+      recovery_procedure: null
+  lloyds-review:
+    provider: github-actions
+    purpose: Run the dependency audit when a change is proposed
+    required_for_production: true
+    custody:
+      owner: null
+      billing_owner: null
+      transferable: unknown
+      recovery_procedure: null
+  lloyds-site:
+    provider: github-pages
+    purpose: Publish the main branch at the custom domain
+    required_for_production: true
+    custody:
+      owner: null
+      billing_owner: null
+      transferable: unknown
+      recovery_procedure: null
