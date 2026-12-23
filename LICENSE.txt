@@ -1,0 +1,83 @@
+DSS.js — Proprietary Software License
+Copyright © 2026 Dripstatic Studios LLC. All rights reserved.
+
+1. Ownership
+DSS.js is proprietary software. All rights, title, and interest in its original source code, architecture, rendering systems, simulation systems, compilers, algorithms, optimization techniques, tooling, documentation, and associated intellectual property are reserved by Dripstatic Studios LLC.
+
+2. License Restrictions
+Except where expressly authorized through a separate written license agreement issued by Dripstatic Studios LLC, no permission is granted to:
+
+* Use, copy, reproduce, or modify the proprietary software.
+* Distribute, redistribute, sublicense, sell, or commercially exploit the software.
+* Create or distribute derivative works.
+* Incorporate proprietary components into third-party products or services.
+* Reverse engineer, decompile, or disassemble the software, except where expressly permitted by applicable law.
+* Remove or alter copyright, trademark, ownership, or licensing notices.
+
+3. Developer Ecosystem
+Dripstatic Studios LLC may separately release designated components under alternative licenses, including:
+
+* Developer SDKs and public interfaces: Apache License 2.0.
+* Examples, tutorials, and starter projects: MIT License.
+* Runtime distribution: DSS.js Commercial License.
+* Professional and enterprise integrations: Separate commercial licensing agreements.
+
+Alternative licenses apply exclusively to components expressly designated under those licenses. They do not extend to the proprietary DSS.js engine or other protected components.
+
+4. Commercial Licensing
+Dripstatic Studios LLC reserves the right to establish separate licensing arrangements for:
+
+* Community development and noncommercial experimentation.
+* Independent developers and small studios.
+* Professional commercial deployment.
+* Enterprise integration and distribution.
+* Authorized source-code access.
+* Custom development, support, and technology partnerships.
+
+No commercial rights are implied by access to demonstrations, documentation, development builds, public interfaces, or distributed software.
+
+5. Third-Party Components
+Third-party software, libraries, dependencies, and assets remain subject to their respective licenses and ownership terms. Nothing in this license supersedes applicable third-party licensing obligations.
+
+6. Trademarks and Branding
+No permission is granted to use the DSS.js or Dripstatic Studios names, logos, branding, or associated marks in a manner that implies endorsement, affiliation, sponsorship, or authorization without express written consent.
+
+7. Reservation of Rights
+All rights not expressly granted are reserved by Dripstatic Studios LLC.
+Public availability, demonstration, distribution, or accessibility of any portion of DSS.js does not constitute a waiver of intellectual property rights or a grant of an open-source license.
+
+8. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, DRIPSTATIC STUDIOS LLC SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR RELATING TO THE SOFTWARE, ITS USE, OR OTHER DEALINGS IN THE SOFTWARE.
+
+9. Licensing Inquiries
+All requests for commercial licensing, redistribution, integration, source access, or technology partnerships must be directed to Dripstatic Studios LLC.
+
+DSS.js — Developed by Dripstatic Studios LLC.
+Proprietary core. Open developer ecosystem. Controlled commercial distribution.
+Copyright © 2026 Dripstatic Studios LLC. All rights reserved.
+
+---
+
+DSS.js: third-party notices
+
+These parts keep their own terms. The DSS.js Proprietary Software License does not replace them.
+
+1. Hash functions in the shaders (hash31, h12, h22 and close relatives) follow "Hash without Sine".
+Copyright (c) 2014 David Hoskins. MIT License.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation
+files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+2. The function radicalInverse matches the one Holger Dammertz published in "Hammersley Points on the Hemisphere" (2012),
+http://holger.dammertz.org/stuff/notes_HammersleyOnHemisphere.html, under other names. That page is licensed under CC BY 3.0,
+http://creativecommons.org/licenses/by/3.0/, and credits the bit reversal to Hacker's Delight by Henry S. Warren.
