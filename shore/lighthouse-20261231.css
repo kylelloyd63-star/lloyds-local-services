@@ -1,0 +1,13 @@
+/* A bounded microinteraction for the existing Lloyd's homepage link. */
+.top .brand .ll-lighthouse{overflow:hidden;flex:none;isolation:isolate}
+.ll-lighthouse .ll-beam,.ll-lighthouse .ll-lantern,.ll-lighthouse .ll-voyage{opacity:0;pointer-events:none}
+.ll-lighthouse .ll-beam{transform-box:view-box;transform-origin:50% 34%;transform:rotate(var(--ll-angle,0deg));transition:transform .12s linear,opacity .22s ease}
+.ll-lighthouse .ll-lantern{transition:opacity .23s ease;filter:drop-shadow(0 0 2px #f6dfa3)}
+.top .brand:focus-visible .ll-beam,.top .brand[data-ll-active] .ll-beam,.top .brand[data-ll-greet] .ll-beam,
+.top .brand:focus-visible .ll-lantern,.top .brand[data-ll-active] .ll-lantern,.top .brand[data-ll-greet] .ll-lantern{opacity:1}
+.top .brand[data-ll-greet] .ll-beam,.top .brand:focus-visible:not([data-ll-active]) .ll-beam{animation:ll-sweep 1.35s ease-in-out both}
+.top .brand:focus-visible .ll-voyage,.top .brand[data-ll-active] .ll-voyage,.top .brand[data-ll-greet] .ll-voyage{animation:ll-passage 1.65s ease-in-out both}
+@keyframes ll-sweep{0%{transform:rotate(-45deg);opacity:0}15%{opacity:1}65%{transform:rotate(32deg)}100%{transform:rotate(0deg)}}
+@keyframes ll-passage{0%{opacity:0;transform:translateX(-13px)}18%{opacity:1}76%{opacity:1}100%{opacity:0;transform:translateX(34px)}}
+@media (hover:hover){.top .brand:hover .ll-beam,.top .brand:hover .ll-lantern{opacity:1}.top .brand:hover .ll-voyage{animation:ll-passage 1.65s ease-in-out both}}
+@media (prefers-reduced-motion:reduce){.ll-lighthouse .ll-beam,.ll-lighthouse .ll-lantern,.ll-lighthouse .ll-voyage{transition:none!important;animation:none!important;transform:none!important}.top .brand:focus-visible .ll-voyage,.top .brand[data-ll-active] .ll-voyage,.top .brand[data-ll-greet] .ll-voyage{opacity:1}}
