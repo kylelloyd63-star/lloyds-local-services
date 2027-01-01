@@ -38,3 +38,21 @@ services:
       billing_owner: null
       transferable: unknown
       recovery_procedure: null
+  lloyds-prints:
+    provider: cloudflare
+    purpose: Serve the linked prints and forms shop and verify digital delivery
+    required_for_production: false
+    custody:
+      owner: null
+      billing_owner: null
+      transferable: unknown
+      recovery_procedure: null
+  lloyds-prints-payments:
+    provider: stripe
+    purpose: Process payments for digital products at the linked shop
+    required_for_production: false
+    custody:
+      owner: null
+      billing_owner: null
+      transferable: unknown
+      recovery_procedure: null
