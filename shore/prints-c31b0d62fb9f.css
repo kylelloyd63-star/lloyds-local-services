@@ -1,0 +1,13 @@
+/* Scoped only to the one Lloyd's footer hosting Prints & forms. */
+@media (min-width:1051px) and (max-width:1170px) {
+  footer .bottom:has(.printsLink) {gap:18px}
+}
+@media (max-width:639px) {
+  footer .bottom:has(.printsLink) {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:15px;row-gap:1px;padding-block:22px 26px}
+  footer .bottom:has(.printsLink) .brand,
+  footer .bottom:has(.printsLink)>span {grid-column:1/-1}
+  footer .bottom:has(.printsLink) .brand {margin-bottom:9px}
+  footer .bottom:has(.printsLink) .brand span span{display:inline;font:inherit;letter-spacing:inherit}
+  footer .bottom:has(.printsLink)>span {margin-top:13px}
+  footer .bottom:has(.printsLink)>a:not(.brand) {justify-self:start}
+}
