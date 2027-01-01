@@ -1,0 +1,67 @@
+Lloyd’s Local Services — Proprietary Software License
+Copyright © 2026 Dripstatic Studios LLC. All rights reserved.
+
+Lloyd’s Local Services is proprietary software of Dripstatic Studios LLC, made with DSS.js. The terms of the DSS.js Proprietary Software License below apply to the whole of Lloyd’s Local Services, including its code, interface, art, text, audio, data, documentation and builds, in the same way they apply to DSS.js.
+
+Third-party software, libraries, models, fonts and assets remain under their own licenses and ownership terms (section 5). Their license files and notices stay in force and must travel with copies.
+
+----------------------------------------------------------------------
+
+DSS.js — Proprietary Software License
+Copyright © 2026 Dripstatic Studios LLC. All rights reserved.
+
+1. Ownership
+DSS.js is proprietary software. All rights, title, and interest in its original source code, architecture, rendering systems, simulation systems, compilers, algorithms, optimization techniques, tooling, documentation, and associated intellectual property are reserved by Dripstatic Studios LLC.
+
+2. License Restrictions
+Except where expressly authorized through a separate written license agreement issued by Dripstatic Studios LLC, no permission is granted to:
+
+* Use, copy, reproduce, or modify the proprietary software.
+* Distribute, redistribute, sublicense, sell, or commercially exploit the software.
+* Create or distribute derivative works.
+* Incorporate proprietary components into third-party products or services.
+* Reverse engineer, decompile, or disassemble the software, except where expressly permitted by applicable law.
+* Remove or alter copyright, trademark, ownership, or licensing notices.
+
+3. Developer Ecosystem
+Dripstatic Studios LLC may separately release designated components under alternative licenses, including:
+
+* Developer SDKs and public interfaces: Apache License 2.0.
+* Examples, tutorials, and starter projects: MIT License.
+* Runtime distribution: DSS.js Commercial License.
+* Professional and enterprise integrations: Separate commercial licensing agreements.
+
+Alternative licenses apply exclusively to components expressly designated under those licenses. They do not extend to the proprietary DSS.js engine or other protected components.
+
+4. Commercial Licensing
+Dripstatic Studios LLC reserves the right to establish separate licensing arrangements for:
+
+* Community development and noncommercial experimentation.
+* Independent developers and small studios.
+* Professional commercial deployment.
+* Enterprise integration and distribution.
+* Authorized source-code access.
+* Custom development, support, and technology partnerships.
+
+No commercial rights are implied by access to demonstrations, documentation, development builds, public interfaces, or distributed software.
+
+5. Third-Party Components
+Third-party software, libraries, dependencies, and assets remain subject to their respective licenses and ownership terms. Nothing in this license supersedes applicable third-party licensing obligations.
+
+6. Trademarks and Branding
+No permission is granted to use the DSS.js or Dripstatic Studios names, logos, branding, or associated marks in a manner that implies endorsement, affiliation, sponsorship, or authorization without express written consent.
+
+7. Reservation of Rights
+All rights not expressly granted are reserved by Dripstatic Studios LLC.
+Public availability, demonstration, distribution, or accessibility of any portion of DSS.js does not constitute a waiver of intellectual property rights or a grant of an open-source license.
+
+8. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, DRIPSTATIC STUDIOS LLC SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR RELATING TO THE SOFTWARE, ITS USE, OR OTHER DEALINGS IN THE SOFTWARE.
+
+9. Licensing Inquiries
+All requests for commercial licensing, redistribution, integration, source access, or technology partnerships must be directed to Dripstatic Studios LLC.
+
+DSS.js — Developed by Dripstatic Studios LLC.
+Proprietary core. Open developer ecosystem. Controlled commercial distribution.
+Copyright © 2026 Dripstatic Studios LLC. All rights reserved.

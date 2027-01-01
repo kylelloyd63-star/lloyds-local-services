@@ -1,0 +1,26 @@
+DSS.js: third-party notices
+
+These parts keep their own terms. The DSS.js Proprietary Software License does not replace them.
+
+1. Hash functions in the shaders (hash31, h12, h22 and close relatives) follow "Hash without Sine".
+Copyright (c) 2014 David Hoskins. MIT License.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation
+files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+2. The function radicalInverse (radicalInverse2 in some builds) is adapted from radicalInverse_VdC by Holger Dammertz,
+published in "Hammersley Points on the Hemisphere" (2012),
+http://holger.dammertz.org/stuff/notes_HammersleyOnHemisphere.html. That page is licensed under CC BY 3.0,
+http://creativecommons.org/licenses/by/3.0/, and credits the bit reversal to Hacker's Delight by Henry S. Warren.
+Changes made for DSS.js: the function was renamed and its spacing tightened. One copy calls its input x and shortens the
+last number to 2.32830643654e-10. It was also rewritten in JavaScript, and for WebGPU, where the built-in reverseBits does
+the bit steps. Holger Dammertz has not endorsed DSS.js or anything made with it.
